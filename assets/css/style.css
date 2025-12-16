@@ -1,0 +1,16 @@
+.authWrapper{
+    min-height : 100vh;
+    width : 100%;
+    background-color: aquamarine;
+    display : flex;
+    justify-content: center;
+    align-items : center;
+}
+.authWrapper .nav-pills .nav-link{
+    /* flex-grow : 1; */
+    border-radius : 20px;
+}
+.AuthCard{
+    width:90%;
+    max-width : 600px;
+}
